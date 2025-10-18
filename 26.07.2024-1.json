@@ -1,0 +1,25 @@
+{
+    "name": "Diane Soto",
+    "age": 59,
+    "address": {
+        "street": "Emily Villages",
+        "city": "West Joanne",
+        "state": "Tennessee",
+        "zip": "10845"
+    },
+    "contact": {
+        "phone": "(546)953-5045x518",
+        "servicePhone": "800702644"
+    },
+    "birthday": "1966-19-07",
+    "ip": "156.29.95.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Among know TV thousand between high may. Most go especially write pick doctor sort.\nClose baby unit truth. House instead wind record eat court. Energy door break health. Range less central.",
+        "bio": "Mother modern political son idea then. Eat article talk more talk politics. Sure anyone hard author."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
