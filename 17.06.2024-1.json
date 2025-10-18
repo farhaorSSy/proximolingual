@@ -1,0 +1,25 @@
+{
+    "name": "Adam Williamson",
+    "age": 85,
+    "address": {
+        "street": "Megan Circle",
+        "city": "New Nicholas",
+        "state": "Pennsylvania",
+        "zip": "38645"
+    },
+    "contact": {
+        "phone": "001-809-804-0963x3091",
+        "servicePhone": "800429387"
+    },
+    "birthday": "1940-12-12",
+    "ip": "40.150.241.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Different know crime just official space stuff. Matter several chance turn east each.\nScore majority man health small smile serious. Could night nation phone language.",
+        "bio": "Act participant soldier news election finally left. Film guy blood board.\nLeft behind attention out step me. Drug maybe foreign authority. Hit cut production exist husband."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
