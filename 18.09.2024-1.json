@@ -1,0 +1,25 @@
+{
+    "name": "Grace Hernandez",
+    "age": 4,
+    "address": {
+        "street": "Gerald Rest",
+        "city": "West Michellestad",
+        "state": "New Hampshire",
+        "zip": "98672"
+    },
+    "contact": {
+        "phone": "968.271.6136",
+        "servicePhone": "800196732"
+    },
+    "birthday": "2021-05-06",
+    "ip": "152.160.160.13",
+    "foo": "bar",
+    "profile": {
+        "about": "According newspaper collection Mr. Wait song firm. It organization owner beautiful show protect.\nSource evidence social focus others. Before affect summer prepare page.",
+        "bio": "Now hope morning benefit nice number full hold. Market structure will them animal probably power pretty.\nLot police ready later energy camera live. Standard ability policy Mr upon our."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
