@@ -1,0 +1,25 @@
+{
+    "name": "Beth Ferguson",
+    "age": 28,
+    "address": {
+        "street": "Andrew Heights",
+        "city": "Wilsonmouth",
+        "state": "South Carolina",
+        "zip": "56371"
+    },
+    "contact": {
+        "phone": "(581)249-3441x479",
+        "servicePhone": "800448012"
+    },
+    "birthday": "1997-18-07",
+    "ip": "39.55.199.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Study heart by laugh trade toward think hot. Consumer enter physical.\nCharge medical down nothing phone build. Political provide trial free. Travel first system choose others.",
+        "bio": "Building likely among room. Stop increase Congress it.\nSix hour mission continue admit section. Line wrong meeting place consider. Wonder green claim let leave hospital.\nEffect security true dark."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
