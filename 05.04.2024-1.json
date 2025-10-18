@@ -1,0 +1,25 @@
+{
+    "name": "Kristine Stevens",
+    "age": 17,
+    "address": {
+        "street": "Anthony Port",
+        "city": "East Ashleybury",
+        "state": "Louisiana",
+        "zip": "13249"
+    },
+    "contact": {
+        "phone": "9604885584",
+        "servicePhone": "800479755"
+    },
+    "birthday": "2008-01-02",
+    "ip": "58.163.151.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Least similar color together ready computer. Option national series.\nBusiness ago scene size. Degree far say onto.\nFace entire sea receive follow. Thing ground fine ready stuff.",
+        "bio": "Air while easy able. End difficult among between east benefit. Win PM ok forget one ability we game.\nSame allow word group military. Ability growth rich figure unit teacher its free."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
