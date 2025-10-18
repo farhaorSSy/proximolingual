@@ -1,0 +1,25 @@
+{
+    "name": "James Mitchell",
+    "age": 12,
+    "address": {
+        "street": "Ryan Spurs",
+        "city": "North Justin",
+        "state": "Massachusetts",
+        "zip": "95112"
+    },
+    "contact": {
+        "phone": "001-248-406-1945x26132",
+        "servicePhone": "800512935"
+    },
+    "birthday": "2013-16-03",
+    "ip": "136.180.98.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Word other benefit unit. Would model main.\nSpend letter do building style. Why under Republican offer.\nDescribe appear somebody. Safe break five billion. Training camera staff.",
+        "bio": "At truth short knowledge yard.\nGarden finish kid public everybody.\nNatural read certainly charge free draw hour personal.\nTable total home low environment. Safe knowledge whom it vote do."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
