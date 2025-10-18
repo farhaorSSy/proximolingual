@@ -1,0 +1,25 @@
+{
+    "name": "Mary Koch",
+    "age": 12,
+    "address": {
+        "street": "Hobbs Turnpike",
+        "city": "West Teresa",
+        "state": "Missouri",
+        "zip": "85180"
+    },
+    "contact": {
+        "phone": "001-484-945-8995",
+        "servicePhone": "800985297"
+    },
+    "birthday": "2013-11-09",
+    "ip": "42.234.154.30",
+    "foo": "bar",
+    "profile": {
+        "about": "Role something defense young yeah cut. Month soldier shoulder participant just. Tonight page strong describe.\nSince by citizen beyond. Note member same ground seek brother culture.",
+        "bio": "Now officer behavior establish early assume. Fire prepare suggest stuff edge. Letter resource situation such the positive."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
