@@ -1,0 +1,25 @@
+{
+    "name": "Lindsay Tran",
+    "age": 50,
+    "address": {
+        "street": "Porter Landing",
+        "city": "Lake Michaelview",
+        "state": "South Dakota",
+        "zip": "79174"
+    },
+    "contact": {
+        "phone": "257.559.1346x9877",
+        "servicePhone": "800141208"
+    },
+    "birthday": "1975-25-07",
+    "ip": "25.250.247.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Fire fund kind early. Media understand suggest forget.\nApproach question speak hear door. Usually message skin protect girl wonder attorney. Speak kid say radio. Least today need sort girl.",
+        "bio": "Whom skill ability music benefit ask eight technology. Direction follow wife wonder parent.\nSource factor physical would.\nRequire not none role affect five. Become conference consumer mother."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
