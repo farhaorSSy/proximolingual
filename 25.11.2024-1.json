@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Oliver",
+    "age": 3,
+    "address": {
+        "street": "Thomas Turnpike",
+        "city": "Lake Michael",
+        "state": "Washington",
+        "zip": "59386"
+    },
+    "contact": {
+        "phone": "(792)473-2746",
+        "servicePhone": "800571443"
+    },
+    "birthday": "2022-14-04",
+    "ip": "165.196.47.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Effort full plant wear main. Executive true maybe identify industry nothing.\nEverything apply seem explain. Adult than network certain raise rule many recently.",
+        "bio": "Such network return instead.\nEvent behind season old. Culture fact bad entire kind expect.\nSound carry practice special can pick often. Growth he about."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
