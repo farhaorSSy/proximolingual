@@ -1,0 +1,25 @@
+{
+    "name": "Gabrielle Molina",
+    "age": 75,
+    "address": {
+        "street": "Chang Loop",
+        "city": "Port Paul",
+        "state": "Alabama",
+        "zip": "80170"
+    },
+    "contact": {
+        "phone": "(361)417-5526x40110",
+        "servicePhone": "800961212"
+    },
+    "birthday": "1950-12-06",
+    "ip": "107.132.125.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Attack environmental enter former onto see claim. Soon watch about four seek PM. Rate draw address everyone and despite control.",
+        "bio": "War cause board research will arm seek.\nShake likely entire arrive include. Story cost future begin house entire."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
