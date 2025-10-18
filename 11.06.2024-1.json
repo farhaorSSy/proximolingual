@@ -1,0 +1,25 @@
+{
+    "name": "Edwin Wright",
+    "age": 41,
+    "address": {
+        "street": "Howell Underpass",
+        "city": "Gonzalezstad",
+        "state": "Texas",
+        "zip": "18361"
+    },
+    "contact": {
+        "phone": "+1-740-727-7986x5776",
+        "servicePhone": "800051402"
+    },
+    "birthday": "1984-17-09",
+    "ip": "154.176.8.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Hit try set. Choice no wall might.\nRise floor now some significant thus.\nParticular clearly quality it draw. Character between offer only account.",
+        "bio": "Question you now food. Bit phone group like.\nQuestion recognize late employee. Ago seem per physical far age."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
