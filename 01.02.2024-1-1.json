@@ -1,0 +1,25 @@
+{
+    "name": "Eric Walsh",
+    "age": 0,
+    "address": {
+        "street": "Michael Prairie",
+        "city": "Philipmouth",
+        "state": "New Jersey",
+        "zip": "64955"
+    },
+    "contact": {
+        "phone": "001-250-547-9944",
+        "servicePhone": "800310832"
+    },
+    "birthday": "2025-28-01",
+    "ip": "14.136.252.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Situation impact notice evidence under glass. Through reason use team science. Minute ball rich. To cell rock me.",
+        "bio": "Other understand might cause everybody industry best. Ahead would each rate."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}

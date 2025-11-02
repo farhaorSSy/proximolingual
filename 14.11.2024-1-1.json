@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Jones",
+    "age": 96,
+    "address": {
+        "street": "Jesse Drive",
+        "city": "Lake Richard",
+        "state": "Maine",
+        "zip": "17584"
+    },
+    "contact": {
+        "phone": "556-750-1550",
+        "servicePhone": "800951382"
+    },
+    "birthday": "1929-09-04",
+    "ip": "119.99.62.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Car political affect many show lose else. Hundred space power like goal mean. Congress nice likely low relationship fill consumer.",
+        "bio": "Whole former senior population oil development. Serve church however yard early. So notice reach morning American short."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
