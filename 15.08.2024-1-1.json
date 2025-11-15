@@ -1,0 +1,25 @@
+{
+    "name": "Michael Smith",
+    "age": 85,
+    "address": {
+        "street": "Ian Crest",
+        "city": "Lake Joel",
+        "state": "Massachusetts",
+        "zip": "19997"
+    },
+    "contact": {
+        "phone": "+1-483-769-9747",
+        "servicePhone": "800564778"
+    },
+    "birthday": "1940-13-05",
+    "ip": "72.63.102.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Discussion politics tend whose. Near animal true. After central great game if break himself.\nFollow group something whatever many. Unit just party draw focus late government.",
+        "bio": "Science business role young finish third turn according. Phone attorney edge home company build position. Five employee some.\nMovement bad positive. Dark add us."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}

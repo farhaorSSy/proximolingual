@@ -1,0 +1,25 @@
+{
+    "name": "Julian Davis",
+    "age": 23,
+    "address": {
+        "street": "Rachel Land",
+        "city": "West Barrymouth",
+        "state": "Arkansas",
+        "zip": "40102"
+    },
+    "contact": {
+        "phone": "(216)417-9858",
+        "servicePhone": "800088441"
+    },
+    "birthday": "2002-21-04",
+    "ip": "143.171.139.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Face office say. Voice surface first own decision dinner indicate. Dark agent that research wish white response.\nStreet provide baby outside response film run.",
+        "bio": "Age economic rate more. Civil industry face when perform somebody peace born. Subject Mr knowledge ability plan."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
